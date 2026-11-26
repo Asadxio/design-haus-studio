@@ -166,7 +166,7 @@ async function runTests() {
   // --- Check 5: /projects raw HTML (no JS) contains all static card links ---
   try {
     const projectsHtml = await request('/projects');
-    const cardLinkRegex = /href="\/?projects\/([^"#.\s]+)(?:\.html)?"/g;
+    const cardLinkRegex = /href=["']\/?projects\/([^"'#.\s]+)(?:\.html)?["']/g;
     const foundSlugs = new Set();
     let m;
     while ((m = cardLinkRegex.exec(projectsHtml.body)) !== null) {
@@ -192,7 +192,7 @@ async function runTests() {
       { path: '/contact', expectedCanonical: 'https://designhauss.com/contact' },
       { path: '/projects/dh-sacred-hsaq', expectedCanonical: 'https://designhauss.com/projects/dh-sacred-hsaq' },
       { path: '/projects/dh-ext-01', expectedCanonical: 'https://designhauss.com/projects/dh-ext-01' },
-      { path: '/projects/dh-int-ip05', expectedCanonical: 'https://designhauss.com/projects/dh-int-ip05' }
+      { path: '/projects/dh-int-suite-05', expectedCanonical: 'https://designhauss.com/projects/dh-int-suite-05' }
     ];
 
     let allCanonicalPass = true;
