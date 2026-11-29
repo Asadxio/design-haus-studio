@@ -17,3 +17,29 @@ https://www.designhauss.com/*   https://designhauss.com/:splat   301!
 /services.html  /services  301!
 /projects.html  /projects  301!
 /contact.html   /contact   301!
+
+# 5) Nearby city SEO landing pages (.html -> clean canonical URLs)
+/service-areas.html                                     /service-areas                                   301!
+/locations/index.html                                   /service-areas                                   301!
+/locations/                                             /service-areas                                   301!
+/locations                                              /service-areas                                   301!
+/locations/bankapur-engineers-architects.html           /locations/bankapur-engineers-architects         301!
+/locations/haveri-engineers-architects.html             /locations/haveri-engineers-architects           301!
+/locations/hubli-hubali-engineers-architects.html       /locations/hubli-hubali-engineers-architects     301!
+/locations/belgaum-belagavi-engineers-architects.html   /locations/belgaum-belagavi-engineers-architects 301!
+/locations/davanagere-engineers-architects.html         /locations/davanagere-engineers-architects       301!
+/locations/mundgod-mundagod-engineers-architects.html   /locations/mundgod-mundagod-engineers-architects 301!
+/locations/hangal-engineers-architects.html             /locations/hangal-engineers-architects           301!
+/locations/savanur-engineers-architects.html            /locations/savanur-engineers-architects          301!
+/locations/shiggaon-shiggao-engineers-architects.html   /locations/shiggaon-shiggao-engineers-architects 301!
+/locations/byadgi-engineers-architects.html             /locations/byadgi-engineers-architects           301!
+/locations/ranebennur-engineers-architects.html         /locations/ranebennur-engineers-architects       301!
+/locations/dharwad-engineers-architects.html            /locations/dharwad-engineers-architects          301!
+/locations/laxmeshwar-engineers-architects.html         /locations/laxmeshwar-engineers-architects       301!
+/locations/kalghatgi-engineers-architects.html          /locations/kalghatgi-engineers-architects        301!
+/locations/kundgol-engineers-architects.html            /locations/kundgol-engineers-architects          301!
+/locations/sirsi-engineers-architects.html              /locations/sirsi-engineers-architects            301!
+/locations/yellapur-engineers-architects.html           /locations/yellapur-engineers-architects         301!
+/locations/gadag-engineers-architects.html              /locations/gadag-engineers-architects            301!
+/locations/hirekerur-engineers-architects.html          /locations/hirekerur-engineers-architects        301!
+/locations/harihar-engineers-architects.html            /locations/harihar-engineers-architects          301!

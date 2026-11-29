@@ -46,6 +46,7 @@ const allowedRootFiles = [
   'robots.txt',
   'royal.css',
   'royal.js',
+  'service-areas.html',
   'services-3d.js',
   'services.html',
   'site-3d.js',
@@ -88,6 +89,7 @@ function copyDirRecursive(source, target) {
 
 copyDirRecursive(path.join(srcDir, 'assets'), path.join(publishDir, 'assets'));
 copyDirRecursive(path.join(srcDir, 'projects'), path.join(publishDir, 'projects'));
+copyDirRecursive(path.join(srcDir, 'locations'), path.join(publishDir, 'locations'));
 
 // 3. Verify exclusions
 function checkDisallowed(dir) {

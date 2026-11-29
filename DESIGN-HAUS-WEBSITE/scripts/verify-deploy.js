@@ -153,7 +153,8 @@ async function runTests() {
       }));
     }
 
-    const expectedTotal = totalProjects + 5;
+    const locationsData = require('./locations-data');
+    const expectedTotal = totalProjects + 5 + 1 + locationsData.length;
     results.check4 = {
       name: `Sitemap all ${expectedTotal} URLs return 200`,
       status: (sitemap200Count === expectedTotal && sitemapFails.length === 0) ? 'PASS' : 'FAIL',
